@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: >-
+  Transient thermal-response data for nanoparticle-enhanced and fin-enhanced
+  phase change material battery cooling
+message: >-
+  If you use these datasets, please cite the Data Descriptor listed under
+  preferred-citation.
+type: dataset
+version: 3.0.0
+date-released: "2026-07-17"
+license: CC-BY-4.0
+repository-code: "https://github.com/<your-account>/<repository-name>"
+abstract: >-
+  Two curated datasets of transient thermal response for passive lithium-ion
+  battery cooling with phase change materials. The nanoparticle set holds 91
+  cases and 34,644 time-series rows; the fin set holds 151 cases and 12,844
+  rows. Cases come from nine published studies and from simulations run by the
+  authors, harmonized onto one schema with effective properties, dimensionless
+  groups, and a complete source record.
+keywords:
+  - lithium-ion battery
+  - battery thermal management
+  - phase change material
+  - nanoparticle-enhanced PCM
+  - fin-enhanced PCM
+  - liquid fraction
+  - surrogate modelling
+  - machine learning benchmark
+authors:
+  - family-names: Nasiri
+    given-names: Mahdieh
+    affiliation: Department of Mechanical Engineering, Stevens Institute of Technology
+    email: mnasiri@stevens.edu
+  - family-names: Amini
+    given-names: Erfan
+    affiliation: Center for Climate Systems Research, Columbia University
+  - family-names: Hadim
+    given-names: Hamid
+    affiliation: Department of Mechanical Engineering, Stevens Institute of Technology
+preferred-citation:
+  type: article
+  title: >-
+    Transient thermal-response data for nanoparticle-enhanced and fin-enhanced
+    phase change material battery cooling
+  journal: Scientific Data
+  year: 2026
+  notes: Manuscript under review. Volume, pages, and DOI to be added on publication.
+  authors:
+    - family-names: Nasiri
+      given-names: Mahdieh
+    - family-names: Amini
+      given-names: Erfan
+    - family-names: Hadim
+      given-names: Hamid
