@@ -9,7 +9,7 @@ type: dataset
 version: 3.0.0
 date-released: "2026-07-17"
 license: CC-BY-4.0
-repository-code: "https://github.com/<your-account>/<repository-name>"
+repository-code: "https://github.com/mahdis8855/pcm-battery-thermal-datasets"
 abstract: >-
   Two curated datasets of transient thermal response for passive lithium-ion
   battery cooling with phase change materials. The nanoparticle set holds 91
