@@ -91,8 +91,8 @@ The cleaning steps that produced them are recorded in [CHANGELOG.md](CHANGELOG.m
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-account>/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/mahdis8855/pcm-battery-thermal-datasets.git
+cd pcm-battery-thermal-datasets
 pip install -r requirements.txt
 ```
 
