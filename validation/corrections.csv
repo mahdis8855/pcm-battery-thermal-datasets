@@ -1,0 +1,140 @@
+set,case_id,change,reason
+nano,48,split from case 48,"5C, 3 vol% Cu run; three runs shared one label"
+nano,91,split from case 48,"5C, 7 vol% Cu run; three runs shared one label"
+nano,92,split from case 48,"5C, 10 vol% Cu run; three runs shared one label"
+nano,48,last liquid-fraction sample blanked,export writes zero at the final step
+nano,51,last liquid-fraction sample blanked,export writes zero at the final step
+nano,65,last liquid-fraction sample blanked,export writes zero at the final step
+nano,91,last liquid-fraction sample blanked,export writes zero at the final step
+nano,93,record added,"particle-free curve of Figs. 16 and 17, the only pure-PCM case in this source"
+nano,80,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,81,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,85,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,90,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,82,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,83,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,84,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,89,T and liquid-fraction curves re-digitized; CuO loading set to 5 vol%,stored curve failed the audit; base case of the source contains 5 vol% CuO (its Table 3)
+nano,86,T and liquid-fraction curves re-digitized,stored curve failed the audit
+nano,87,T and liquid-fraction curves re-digitized,stored curve failed the audit
+nano,88,T and liquid-fraction curves re-digitized,stored curve failed the audit
+nano,29,T curve replaced,read from the vector paths of the source figure
+nano,30,T curve replaced,read from the vector paths of the source figure
+nano,31,T curve replaced,read from the vector paths of the source figure
+nano,67,T curve replaced,read from the vector paths of the source figure
+nano,68,T curve replaced,read from the vector paths of the source figure
+nano,69,T curve replaced,read from the vector paths of the source figure
+nano,38,temperature added,"taken from the second digitization of the same curve, fin record 32"
+nano,39,temperature added,"taken from the second digitization of the same curve, fin record 47"
+nano,40,temperature added,"taken from the second digitization of the same curve, fin record 55"
+nano,19,liquid fraction added,"taken from the second digitization of the same curve, fin record 35"
+nano,20,liquid fraction added,"taken from the second digitization of the same curve, fin record 50"
+nano,21,liquid fraction added,"taken from the second digitization of the same curve, fin record 57"
+nano,41,liquid fraction added,"taken from the second digitization of the same curve, fin record 11"
+nano,42,liquid fraction added,"taken from the second digitization of the same curve, fin record 36"
+nano,43,liquid fraction added,"taken from the second digitization of the same curve, fin record 44"
+nano,77,liquid fraction added,"taken from the second digitization of the same curve, fin record 1"
+nano,78,liquid fraction added,"taken from the second digitization of the same curve, fin record 27"
+nano,79,liquid fraction added,"taken from the second digitization of the same curve, fin record 38"
+nano,32,peak temperature re-read,marker centre of Fig. 8
+nano,33,peak temperature re-read,marker centre of Fig. 8
+nano,34,peak temperature re-read,marker centre of Fig. 8
+nano,35,peak temperature re-read,printed label of Fig. 9(c)
+nano,36,peak temperature re-read,printed label of Fig. 9(c)
+nano,37,peak temperature re-read,printed label of Fig. 9(c)
+nano,44,peak temperature re-read,marker centre of Fig. 8
+nano,45,peak temperature re-read,marker centre of Fig. 8
+nano,46,peak temperature re-read,marker centre of Fig. 8
+fin,62,source corrected to the authors' simulations,was labelled Kumar2025
+fin,63,source corrected to the authors' simulations,was labelled Kumar2025
+fin,64,source corrected to the authors' simulations,was labelled Kumar2025
+fin,0,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,17,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,21,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,23,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,24,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,25,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,33,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,45,record withdrawn,not a pure-PCM baseline: the source case contains 5 vol% CuO; kept in the nanoparticle set
+fin,34,record withdrawn,values belong to a PCM and expanded-graphite system under cycling
+fin,7,record withdrawn,superseded second reading of fin record 4; its temperature differs from the source figure by 0.3 to 0.6 K on average
+fin,14,record withdrawn,superseded second reading of fin record 12; its temperature differs from the source figure by 0.3 to 0.6 K on average
+fin,15,record withdrawn,superseded second reading of fin record 13; its temperature differs from the source figure by 0.3 to 0.6 K on average
+fin,19,record withdrawn,superseded second reading of fin record 18; its temperature differs from the source figure by 0.3 to 0.6 K on average
+fin,108,record withdrawn,superseded second reading of fin record 8; its temperature differs from the source figure by 0.3 to 0.6 K on average
+fin,109,record withdrawn,superseded second reading of fin record 2; its temperature differs from the source figure by 0.3 to 0.6 K on average
+fin,100,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,101,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,102,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,103,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,104,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,105,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,106,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,107,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,132,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,133,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,134,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,135,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,136,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,137,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,138,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,139,reclassified as PCM strips,"the ""PCM-fins"" of the source are strips of PCM with no metal"
+fin,6,two liquid-fraction samples removed,stray zeros at 100 and 150 s
+fin,3,T curve re-digitized,stored curve carried a bias of about 0.5 K
+fin,5,T curve re-digitized,stored curve carried a bias of about 0.5 K
+fin,6,T curve re-digitized,stored curve carried a bias of about 0.5 K
+fin,2,T curve re-digitized,T and liquid fraction were held in two separate records
+fin,8,T curve re-digitized,T and liquid fraction were held in two separate records
+fin,110,T curve replaced,read from the vector paths of the source figure
+fin,111,T curve replaced,read from the vector paths of the source figure
+fin,112,T curve replaced,read from the vector paths of the source figure
+fin,113,T curve replaced,read from the vector paths of the source figure
+fin,114,T curve replaced,read from the vector paths of the source figure
+fin,115,T curve replaced,read from the vector paths of the source figure
+fin,116,T curve replaced,read from the vector paths of the source figure
+fin,40,T and liquid-fraction curves added,the source plots both; the original release held three liquid-fraction points
+fin,51,T and liquid-fraction curves added,the source plots both; the original release held three liquid-fraction points
+fin,53,T and liquid-fraction curves added,the source plots both; the original release held three liquid-fraction points
+fin,142,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,143,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,144,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,145,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,146,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,147,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,148,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,149,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,150,T curve re-digitized,the original release held one common shape scaled to each end temperature
+fin,141,end-of-discharge liquid fraction added,stated in the text of the source for the same case
+fin,140,end-of-discharge liquid fraction added,stated in the text of the source for the same case
+fin,43,value replaced by the 1C peak temperature of Table 5,the stored liquid fraction belongs to a three-cell pack
+fin,2,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,3,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,4,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,5,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,8,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,12,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,13,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,16,fin-metal conductivity set,201 W/mK as tabulated by the source
+fin,18,fin-metal conductivity set,202.4 W/mK as tabulated by the source
+fin,20,fin-metal conductivity set,201 W/mK as tabulated by the source
+fin,22,fin-metal conductivity set,201 W/mK as tabulated by the source
+fin,26,fin-metal conductivity set,201 W/mK as tabulated by the source
+fin,28,fin-metal conductivity set,201 W/mK as tabulated by the source
+fin,29,fin-metal conductivity set,201 W/mK as tabulated by the source
+fin,37,fin-metal conductivity set,160 W/mK as tabulated by the source
+fin,43,fin-metal conductivity set,160 W/mK as tabulated by the source
+fin,111,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,112,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,113,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,114,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,115,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,116,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,141,fin-metal conductivity set,160 W/mK as tabulated by the source
+fin,143,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,144,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,145,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,146,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,147,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,148,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,149,fin-metal conductivity set,400 W/mK as tabulated by the source
+fin,150,fin-metal conductivity set,400 W/mK as tabulated by the source

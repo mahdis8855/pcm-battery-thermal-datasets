@@ -1,0 +1,37 @@
+source,quantity,variable,released,published,difference
+Kumar2025,"peak, Fig 10 (PCM2 1mm, 3C)",T,309.8334,309.9,-0.0666
+Kumar2025,"peak, Fig 10 (PCM2 2mm, 3C)",T,309.8334,309.9,-0.0666
+Kumar2025,"peak, Fig 10 (PCM2 3mm, 3C)",T,309.8334,309.9,-0.0666
+Kumar2025,"peak, Fig 10 (PCM2 1mm, 5C)",T,310.774,310.8,-0.026
+Kumar2025,"peak, Fig 10 (PCM2 2mm, 5C)",T,310.7633,310.8,-0.0367
+Kumar2025,"peak, Fig 10 (PCM2 3mm, 5C)",T,310.7633,310.8,-0.0367
+Kumar2025,"peak, Fig 10 (PCM2 1mm, 7C)",T,317.1622,317.3,-0.1378
+Kumar2025,"peak, Fig 10 (PCM2 2mm, 7C)",T,314.0541,314.2,-0.1459
+Kumar2025,"peak, Fig 10 (PCM2 3mm, 7C)",T,313.7162,313.8,-0.0838
+Kumar2025,"peak, Fig 11 (PCM3 1mm, 7C)",T,326.0799,326.6,-0.5201
+Kumar2025,"peak, Fig 11 (PCM3 1mm, 5C)",T,317.4907,318.0,-0.5093
+Kumar2025,"peak, Fig 11 (PCM3 1mm, 3C)",T,313.7862,314.0,-0.2138
+Ismail2025,"T at 480 s, large format, no fins",T,44.9811,45.1,-0.1189
+Ismail2025,"T at 720 s, large format, no fins",T,51.746,51.8,-0.054
+Ismail2025,"T at 480 s, large format, 9 vertical fins",T,38.3811,38.3,0.0811
+Ismail2025,"T at 720 s, large format, 9 vertical fins",T,44.0169,44.0,0.0169
+Ismail2025,"T at 720 s, large format, 7 horizontal fins",T,42.5192,42.5,0.0192
+Ping2018,"end temperature, Fig 8 (PCM54, 3C, no fins)",T,62.6717,62.8,-0.1283
+Ping2018,"end temperature, Fig 8 (PCM50, 3C, no fins)",T,60.4505,60.5,-0.0495
+Ping2018,"end temperature, Fig 8 (PCM44, 3C, no fins)",T,57.1776,57.2,-0.0224
+Taghilou2022,"peak temperature, Fig 6 + Fig 7 (T∞=-20°C, t=15mm)",T,58.8764,58.95,-0.0736
+Taghilou2022,"peak temperature, Fig 6 + Fig 7 (T∞=50°C, t=15mm)",T,59.8917,59.95,-0.0583
+Huynh2021,"peak temperature, Fig 8(a) (0.5mm PCM, 3C), against markers of Fig 10",T,52.8377,52.8,0.0377
+Huynh2021,"peak temperature, Fig 8(a) (0.55mm PCM, 3C), against markers of Fig 10",T,55.5302,55.51,0.0202
+Huynh2021,"peak temperature, Fig 8(a) (0.6mm PCM, 3C), against markers of Fig 10",T,58.3141,58.3,0.0141
+Huynh2021,"peak temperature, Fig 8(b) (0.5mm PCM, 5C), against markers of Fig 10",T,74.8969,74.91,-0.0131
+Huynh2021,"peak temperature, Fig 8(b) (0.55mm PCM, 5C), against markers of Fig 10",T,80.1679,80.13,0.0379
+Huynh2021,"peak temperature, Fig 8(b) (0.6mm PCM, 5C), against markers of Fig 10",T,85.5177,85.53,-0.0123
+Yang2023a,"drop in peak temperature, 0 to 2 fins",T,0.3004,0.3,0.0004
+Yang2023a,"drop in peak temperature, 2 to 4 fins",T,0.5557,0.55,0.0057
+Yang2023a,"drop in peak temperature, 4 to 6 fins",T,0.6238,0.62,0.0038
+Yang2023a,"drop in peak temperature, 6 to 8 fins",T,0.9972,1.0,-0.0028
+Yang2023a,"drop in peak temperature, 8 to 10 fins",T,1.1856,1.19,-0.0044
+Yang2023a,"drop in peak temperature, 10 to 12 fins",T,0.4565,0.46,-0.0035
+Kumar2025,"peak at 7C, 2 mm PCM, colour bar of Fig 9(a)",T,307.79,307.8,-0.01
+Ping2018,"final liquid fraction, PCM44",LF,0.4273,0.4334,-0.0061
