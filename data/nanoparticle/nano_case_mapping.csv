@@ -1,92 +1,95 @@
-case_id,C rate,Capacity (Ah),cell_length_mm,cell_width_mm,cell_cp_J/kgK,cell_k_W/mK,V,h (W/m2k),T_ambient_K,PCM type,T_melting,cp_J/kgK,k_W/mK,latent_heat_J_kg,ρ_PCM_kg/m3,PCM thickness (mm),Graphene_loading_vol%,CuO_loading_vol%,Al_loading_vol%,Cu_loading_vol%,n_steps,t_max,source_paper,source_figure,data_type
-0,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,0,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-1,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,3,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-2,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,7,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-3,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,10,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-4,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,3,0,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-5,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,7,0,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-6,1,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,10,0,1201,1200.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-7,2,14.6,146,194,1027,25.0,3.7,7,294.15,n-octadecane,301.15,2160.0,0.2,230000,777,9.0,0,0,0,0,99,1190.0,Javani-2014,Fig17 (PCM 9mm curve),transient T(t)
-8,2,14.6,146,194,1027,25.0,3.7,7,294.15,n-octadecane,301.15,2160.0,0.2,230000,777,12.0,0,0,0,0,99,1190.0,Javani-2014,Fig17 (PCM 12mm curve),transient T(t)
-9,2,14.6,146,194,1027,25.0,,7,294.15,n-octadecane,301.15,2160.0,0.2,230000,777,3.0,0,0,0,0,69,1180.0,Javani-2014,Fig17 (PCM 3mm curve),transient T(t)
-10,2,14.6,146,194,1027,25.0,,7,294.15,n-octadecane,301.15,2160.0,0.2,230000,777,6.0,0,0,0,0,99,1190.0,Javani-2014,Fig17 (PCM 6mm curve),transient T(t)
-11,2,14.6,192,145,678,18.2,3.7,7,294.15,Capric acid,302.0,475.59,0.153,152700,888,3.0,0,0,0,0,95,1199.99999999999,Kumar2025,"Fig 4(b) (validation, Capric acid 3 mm)",transient T(t)
-12,3,14.6,192,145,678,18.2,3.7,10,300.0,n-eicosane,309.55,2200.0,0.2,248000,800,1.0,6,0,0,0,73,1125.0,Kumar2025,Fig 16 (PCM2 + 6% Graphene),transient T(t)
-13,3,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,1.0,0,0,0,0,1,1200.0,Kumar2025,"Fig 9(c) (1mm, 3C)",endpoint Tmax
-14,3,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,2.0,0,0,0,0,1,1200.0,Kumar2025,"Fig 9(c) (2mm, 3C)",endpoint Tmax
-15,3,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,3.0,0,0,0,0,1,1200.0,Kumar2025,"Fig 9(c) (3mm, 3C)",endpoint Tmax
-16,3,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,1.0,0,0,0,0,116,1119.463233294042,Kumar2025,"Fig 10 (PCM2 1mm, 3C)",transient T(t) + LF(t)
-17,3,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,2.0,0,0,0,0,90,1119.463233294042,Kumar2025,"Fig 10 (PCM2 2mm, 3C)",transient T(t) + LF(t)
-18,3,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,3.0,0,0,0,0,103,1124.3076923076924,Kumar2025,"Fig 10 (PCM2 3mm, 3C)",transient T(t) + LF(t)
-19,3,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,1.0,0,0,0,0,48,1108.4260731319548,Kumar2025,"Fig 11 (PCM3 1mm, 3C)",transient T(t) + LF(t)
-20,3,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,2.0,0,0,0,0,50,1116.0572337042925,Kumar2025,"Fig 11 (PCM3 2mm, 3C)",transient T(t) + LF(t)
-21,3,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,3.0,0,0,0,0,50,1114.1494435612078,Kumar2025,"Fig 11 (PCM3 3mm, 3C)",transient T(t) + LF(t)
-22,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,0,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-23,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,3,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-24,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,7,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-25,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,10,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-26,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,3,0,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-27,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,7,0,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-28,3,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,10,0,1120,1119.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-29,3,52.3,227,249,566,25.5,3.75,3,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,0.5,0,0,0,0,44,900.0,Huynh2021 (energies),"Fig 8(a) (0.5mm PCM, 3C)",transient T(t)
-30,3,52.3,227,249,566,25.5,3.75,3,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,0.55,0,0,0,0,39,900.0,Huynh2021 (energies),"Fig 8(a) (0.55mm PCM, 3C)",transient T(t)
-31,3,52.3,227,249,566,25.5,3.75,3,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,0.6,0,0,0,0,45,900.0,Huynh2021 (energies),"Fig 8(a) (0.6mm PCM, 3C)",transient T(t)
-32,5,14.6,192,145,678,18.2,3.7,5,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,1.0,0,0,0,0,1,720.0,Kumar2025,"Fig 8 (1mm PCM, h=5)",scatter point (Tmax vs h)
-33,5,14.6,192,145,678,18.2,3.7,5,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,2.0,0,0,0,0,1,720.0,Kumar2025,"Fig 8 (2mm PCM, h=5)",scatter point (Tmax vs h)
-34,5,14.6,192,145,678,18.2,3.7,5,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,3.0,0,0,0,0,1,720.0,Kumar2025,"Fig 8 (3mm PCM, h=5)",scatter point (Tmax vs h)
-35,5,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,1.0,0,0,0,0,2,720.0,Kumar2025,"Fig 8 (1mm PCM, h=10)",scatter point (Tmax vs h)
-36,5,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,2.0,0,0,0,0,2,720.0,Kumar2025,"Fig 8 (2mm PCM, h=10)",scatter point (Tmax vs h)
-37,5,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,3.0,0,0,0,0,2,720.0,Kumar2025,"Fig 8 (3mm PCM, h=10)",scatter point (Tmax vs h)
-38,5,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,1.0,0,0,0,0,55,661.2923076923073,Kumar2025,"Fig 10 (PCM2 1mm, 5C)",transient T(t) + LF(t)
-39,5,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,2.0,0,0,0,0,35,656.8615384615383,Kumar2025,"Fig 10 (PCM2 2mm, 5C)",transient T(t) + LF(t)
-40,5,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,3.0,0,0,0,0,35,655.7538461538456,Kumar2025,"Fig 10 (PCM2 3mm, 5C)",transient T(t) + LF(t)
-41,5,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,1.0,0,0,0,0,40,652.4642289348174,Kumar2025,"Fig 11 (PCM3 1mm, 5C)",transient T(t) + LF(t)
-42,5,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,2.0,0,0,0,0,38,655.8982511923684,Kumar2025,"Fig 11 (PCM3 2mm, 5C)",transient T(t) + LF(t)
-43,5,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,3.0,0,0,0,0,35,658.1875993640698,Kumar2025,"Fig 11 (PCM3 3mm, 5C)",transient T(t) + LF(t)
-44,5,14.6,192,145,678,18.2,3.7,15,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,1.0,0,0,0,0,1,720.0,Kumar2025,"Fig 8 (1mm PCM, h=15)",scatter point (Tmax vs h)
-45,5,14.6,192,145,678,18.2,3.7,15,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,2.0,0,0,0,0,1,720.0,Kumar2025,"Fig 8 (2mm PCM, h=15)",scatter point (Tmax vs h)
-46,5,14.6,192,145,678,18.2,3.7,15,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,3.0,0,0,0,0,1,720.0,Kumar2025,"Fig 8 (3mm PCM, h=15)",scatter point (Tmax vs h)
-47,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,0,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-48,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,0,3,1976,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-49,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,1,2,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-50,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,1,6,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-51,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,1,9,658,657.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-52,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,2,1,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-53,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,2,8,658,657.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-54,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,3,0,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-55,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,3,4,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-56,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,3,7,658,657.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-57,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,4,3,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-58,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,4,6,658,657.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-59,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,5,5,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-60,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,6,1,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-61,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,6,4,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-62,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,7,0,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-63,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,7,3,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-64,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,8,2,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-65,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,9,1,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-66,5,14.6,192,145,678,18.2,3.8,5,298.15,RT-25,298.15,2100.0,0.195,232000,780,3.0,0,0,10,0,659,658.0,USER (own CFD),baseline + nano DOE,transient T(t) + LF(t)
-67,5,52.3,227,249,566,25.5,3.75,3,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,0.5,0,0,0,0,51,550.0,Huynh2021 (energies),"Fig 8(b) (0.5mm PCM, 5C)",transient T(t)
-68,5,52.3,227,249,566,25.5,3.75,3,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,0.55,0,0,0,0,54,550.0,Huynh2021 (energies),"Fig 8(b) (0.55mm PCM, 5C)",transient T(t)
-69,5,52.3,227,249,566,25.5,3.75,3,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,0.6,0,0,0,0,55,550.0,Huynh2021 (energies),"Fig 8(b) (0.6mm PCM, 5C)",transient T(t)
-70,7,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,1.0,0,0,0,0,1,514.0,Kumar2025,"Fig 9(c) (1mm, 7C)",endpoint Tmax
-71,7,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,1.0,6,0,0,0,64,465.0,Kumar2025,"Fig 16 (PCM1 + 6% Graphene, 1mm, 7C)",transient T(t)
-72,7,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,2.0,0,0,0,0,1,514.0,Kumar2025,"Fig 9(c) (2mm, 7C)",endpoint Tmax
-73,7,14.6,192,145,678,18.2,3.7,10,300.0,n-octadecane,301.15,2160.0,0.2,230000,777,3.0,0,0,0,0,1,514.0,Kumar2025,"Fig 9(c) (3mm, 7C)",endpoint Tmax
-74,7,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,1.0,0,0,0,0,121,465.58110905936945,Kumar2025,"Fig 10 (PCM2 1mm, 7C)",transient T(t) + LF(t)
-75,7,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,2.0,0,0,0,0,106,458.2992930819012,Kumar2025,"Fig 10 (PCM2 2mm, 7C)",transient T(t) + LF(t)
-76,7,14.6,192,145,678,18.2,3.7,10,305.0,n-eicosane,309.55,2200.0,0.2,248000,800,3.0,0,0,0,0,98,459.1461026243633,Kumar2025,"Fig 10 (PCM2 3mm, 7C)",transient T(t) + LF(t)
-77,7,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,1.0,0,0,0,0,69,461.95775607540287,Kumar2025,"Fig 11 (PCM3 1mm, 7C)",transient T(t) + LF(t)
-78,7,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,2.0,0,0,0,0,51,461.95775607540287,Kumar2025,"Fig 11 (PCM3 2mm, 7C)",transient T(t) + LF(t)
-79,7,14.6,192,145,678,18.2,3.7,10,310.0,RT-42,311.15,2000.0,0.2,165000,760,3.0,0,0,0,0,51,460.3225073813306,Kumar2025,"Fig 11 (PCM3 3mm, 7C)",transient T(t) + LF(t)
-80,8,5.5,250,82,933,21.0,3.3,20,253.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 6 + Fig 7 (T∞=-20°C, t=15mm)",transient LF(t) + T(t)
-81,8,5.5,250,82,933,21.0,3.3,20,273.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 6 + Fig 7 (T∞=0°C, t=15mm)",transient LF(t) + T(t)
-82,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,5.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 11 + Fig 12 (t=5mm, T∞=25°C)",transient LF(t) + T(t)
-83,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,7.0,0,0,0,0,121,1200.0,Taghilou2022,"Fig 11 + Fig 12 (t=7mm, T∞=25°C)",transient LF(t) + T(t)
-84,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,10.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 11 + Fig 12 (t=10mm, T∞=25°C)",transient LF(t) + T(t)
-85,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 6 + Fig 7 (T∞=25°C, t=15mm)",transient LF(t) + T(t)
-86,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,1,0,0,169,1680.0,Taghilou2022,Fig 16 + Fig 17 (φ=1% CuO),transient LF(t) + T(t)
-87,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,3,0,0,168,1670.0,Taghilou2022,Fig 16 + Fig 17 (φ=3% CuO),transient LF(t) + T(t)
-88,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,5,0,0,168,1680.0,Taghilou2022,Fig 16 + Fig 17 (φ=5% CuO),transient LF(t) + T(t)
-89,8,5.5,250,82,933,21.0,3.3,20,298.15,n-octadecane,301.15,2160.0,0.2,230000,777,20.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 11 + Fig 12 (t=20mm, T∞=25°C)",transient LF(t) + T(t)
-90,8,5.5,250,82,933,21.0,3.3,20,323.15,n-octadecane,301.15,2160.0,0.2,230000,777,15.0,0,0,0,0,169,1680.0,Taghilou2022,"Fig 6 + Fig 7 (T∞=50°C, t=15mm)",transient LF(t) + T(t)
+case_id,physical_case_id,record_role,linked_record,record_class,source,source_doi,source_figure,origin,reading,curve_status,load_profile,temperature_quantity
+0,P001,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+1,P002,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+2,P003,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+3,P004,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+4,P005,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+5,P006,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+6,P007,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+7,P008,primary,,transient T,Javani2014,10.1016/j.ijheatmasstransfer.2013.12.076,Fig17 (PCM 9mm curve),literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+8,P009,primary,,transient T,Javani2014,10.1016/j.ijheatmasstransfer.2013.12.076,Fig17 (PCM 12mm curve),literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+9,P010,primary,,transient T,Javani2014,10.1016/j.ijheatmasstransfer.2013.12.076,Fig17 (PCM 3mm curve),literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+10,P011,primary,,transient T,Javani2014,10.1016/j.ijheatmasstransfer.2013.12.076,Fig17 (PCM 6mm curve),literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+11,P012,primary,,transient T,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 4(b) (validation, Capric acid 3 mm)",literature,raster,unchanged,constant heat flux,maximum cell temperature
+12,P013,primary,,transient T,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,Fig 16 (PCM2 + 6% Graphene),literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+13,P014,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) (1mm, 3C)",literature,transcribed,unchanged,constant-rate discharge,maximum cell temperature
+14,P015,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) (2mm, 3C)",literature,transcribed,unchanged,constant-rate discharge,maximum cell temperature
+15,P016,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) (3mm, 3C)",literature,transcribed,unchanged,constant-rate discharge,maximum cell temperature
+16,P017,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 1mm, 3C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+17,P018,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 2mm, 3C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+18,P019,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 3mm, 3C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+19,P020,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 1mm, 3C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+20,P021,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 2mm, 3C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+21,P022,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 3mm, 3C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+22,P023,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+23,P024,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+24,P025,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+25,P026,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+26,P027,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+27,P028,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+28,P029,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+29,P030,primary,,transient T,Huynh2021,10.3390/en14248386,"Fig 8(a) (0.5mm PCM, 3C)",literature,vector,re-digitized,constant-rate discharge,lumped cell temperature
+30,P031,primary,,transient T,Huynh2021,10.3390/en14248386,"Fig 8(a) (0.55mm PCM, 3C)",literature,vector,re-digitized,constant-rate discharge,lumped cell temperature
+31,P032,primary,,transient T,Huynh2021,10.3390/en14248386,"Fig 8(a) (0.6mm PCM, 3C)",literature,vector,re-digitized,constant-rate discharge,lumped cell temperature
+32,P033,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 8 (1mm PCM, h=5)",literature,raster,corrected,constant-rate discharge,maximum cell temperature
+33,P034,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 8 (2mm PCM, h=5)",literature,raster,corrected,constant-rate discharge,maximum cell temperature
+34,P035,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 8 (3mm PCM, h=5)",literature,raster,corrected,constant-rate discharge,maximum cell temperature
+35,P036,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) and Fig 8 (1 mm PCM, h=10)",literature,transcribed,corrected,constant-rate discharge,maximum cell temperature
+36,P037,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) and Fig 8 (2 mm PCM, h=10)",literature,transcribed,corrected,constant-rate discharge,maximum cell temperature
+37,P038,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) and Fig 8 (3 mm PCM, h=10)",literature,transcribed,corrected,constant-rate discharge,maximum cell temperature
+38,P039,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 1mm, 5C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+39,P040,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 2mm, 5C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+40,P041,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 3mm, 5C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+41,P042,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 1mm, 5C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+42,P043,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 2mm, 5C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+43,P044,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 3mm, 5C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+44,P045,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 8 (1mm PCM, h=15)",literature,raster,corrected,constant-rate discharge,maximum cell temperature
+45,P046,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 8 (2mm PCM, h=15)",literature,raster,corrected,constant-rate discharge,maximum cell temperature
+46,P047,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 8 (3mm PCM, h=15)",literature,raster,corrected,constant-rate discharge,maximum cell temperature
+47,P048,primary,,transient T,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+48,P049,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,split from merged record,constant-rate discharge,maximum cell temperature
+49,P050,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+50,P051,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+51,P052,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+52,P053,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+53,P054,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+54,P055,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+55,P056,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+56,P057,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+57,P058,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+58,P059,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+59,P060,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+60,P061,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+61,P062,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+62,P063,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+63,P064,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+64,P065,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+65,P066,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+66,P067,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,unchanged,constant-rate discharge,maximum cell temperature
+67,P068,primary,,transient T,Huynh2021,10.3390/en14248386,"Fig 8(b) (0.5mm PCM, 5C)",literature,vector,re-digitized,constant-rate discharge,lumped cell temperature
+68,P069,primary,,transient T,Huynh2021,10.3390/en14248386,"Fig 8(b) (0.55mm PCM, 5C)",literature,vector,re-digitized,constant-rate discharge,lumped cell temperature
+69,P070,primary,,transient T,Huynh2021,10.3390/en14248386,"Fig 8(b) (0.6mm PCM, 5C)",literature,vector,re-digitized,constant-rate discharge,lumped cell temperature
+70,P071,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) (1mm, 7C)",literature,transcribed,unchanged,constant-rate discharge,maximum cell temperature
+71,P072,primary,,transient T,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 16 (PCM1 + 6% Graphene, 1mm, 7C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+72,P073,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) (2mm, 7C)",literature,transcribed,unchanged,constant-rate discharge,maximum cell temperature
+73,P074,primary,,endpoint,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 9(c) (3mm, 7C)",literature,transcribed,unchanged,constant-rate discharge,maximum cell temperature
+74,P075,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 1mm, 7C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+75,P076,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 2mm, 7C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+76,P077,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 10 (PCM2 3mm, 7C)",literature,raster,unchanged,constant-rate discharge,maximum cell temperature
+77,P078,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 1mm, 7C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+78,P079,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 2mm, 7C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+79,P080,primary,,transient T + LF,Kumar2025,10.1016/j.ijheatmasstransfer.2025.126858,"Fig 11 (PCM3 3mm, 7C)",literature,raster,completed,constant-rate discharge,maximum cell temperature
+80,P081,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 6 + Fig 7 (T∞=-20°C, t=15mm)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+81,P082,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 6 + Fig 7 (T∞=0°C, t=15mm)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+82,P083,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 11 + Fig 12 (t=5mm, T∞=25°C)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+83,P084,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 11 + Fig 12 (t=7mm, T∞=25°C)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+84,P085,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 11 + Fig 12 (t=10mm, T∞=25°C)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+85,P086,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 6 + Fig 7 (T∞=25°C, t=15mm)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+86,P087,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,Fig 16 + Fig 17 (φ=1% CuO),literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+87,P088,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,Fig 16 + Fig 17 (φ=3% CuO),literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+88,P086,repeat,nano:85,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,Fig 16 + Fig 17 (φ=5% CuO),literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+89,P089,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 11 + Fig 12 (t=20mm, T∞=25°C)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+90,P090,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,"Fig 6 + Fig 7 (T∞=50°C, t=15mm)",literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
+91,P091,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,split from merged record,constant-rate discharge,maximum cell temperature
+92,P092,primary,,transient T + LF,This work,,baseline + nano DOE,own_simulation,simulation,split from merged record,constant-rate discharge,maximum cell temperature
+93,P093,primary,,transient T + LF,Taghilou2022,10.1016/j.est.2022.106029,Fig 16 + Fig 17 (φ=0),literature,raster,re-digitized,charge-discharge cycling,maximum cell temperature
