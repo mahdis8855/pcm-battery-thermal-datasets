@@ -1,172 +1,147 @@
 # Codebook
 
-Field definitions for every file in `data/`. Units are SI unless stated. `case_id` is the primary
-key within a dataset and links a row in any file to its case in any other file.
+Every field of the released files. Empty cells mean that the source does not report the quantity. Units follow the field name.
 
-Empty cells mean the quantity was not reported by the source. They are not zeros. The one exception
-is `h (W/m2k)`, where a value of 0 marks an adiabatic outer wall rather than missing data.
+## Identity
 
----
-
-## 1. Identifiers and responses
-
-Present in the time-series files and, except for `Time_s`, in the per-case feature files.
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `case_id` | integer | - | Unique case identifier. Primary key. |
-| `Time_s` | float | s | Elapsed time from the start of discharge. |
-| `T_k` | float | K | Cell temperature. The primary response. |
-| `liquid_fraction` | float | - | Share of the PCM that has melted, 0 to 1. Empty where the source does not report it. |
+| `case_id` | integer | - | Record number inside one dataset. Primary key that links the files of that dataset. |
+| `physical_case_id` | text | - | Identifier of the physical case (P001 to P139). The same value in two records means the same published curve or run. Use it to join the two datasets without counting a case twice. |
+| `record_role` | category | - | primary: the reference record of a physical case. copy: the same record repeated in the fin dataset as a no-fin baseline. repeat: a second, separate reading of the same published curve. |
+| `linked_record` | text | - | For copy and repeat records, the dataset and case_id of the primary record, for example nano:16. Empty for primary records. |
+| `record_class` | category | - | transient T + LF: at least 10 samples of both temperature and liquid fraction. transient T: at least 10 temperature samples and at most one liquid-fraction value. endpoint: a single reported value, no time history. |
+| `enhancement` | category | - | none, nanoparticle, metal_fin or pcm_strip (strips of PCM on the cell face, no metal). |
 
-## 2. Operating conditions
+## Provenance
 
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `C rate` | float | C | Discharge rate as a multiple of nominal capacity. |
-| `h (W/m2k)` | float | W m⁻² K⁻¹ | Surface convection coefficient. 0 denotes an adiabatic outer boundary. |
-| `T_ambient_K` | float | K | Ambient temperature, also the initial temperature. |
+| `source` | category | - | Study the record comes from. Grouping variable for study-level splits. |
+| `source_doi` | text | - | DOI of the source study. Empty for the authors' own simulations. |
+| `source_figure` | text | - | Figure or table of the source and the curve or row read from it. For own simulations, "baseline + nano DOE" (design-of-experiments run). |
+| `origin` | category | - | literature or own_simulation. |
+| `reading` | category | - | raster: traced from an image. vector: read from the vector paths of the figure in the PDF. transcribed: printed number copied from a table, label or text. simulation: exported from the solver. |
+| `curve_status` | category | - | Change with respect to the original release: unchanged, re-digitized, completed, corrected, split from merged record. |
 
-## 3. Cell descriptors
+## Operating condition
 
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `Capacity (Ah)` | float | Ah | Nominal cell capacity. See `qc_capacity_suspect`. |
-| `cell_length_mm` | float | mm | Cell in-plane length. |
-| `cell_width_mm` | float | mm | Cell in-plane width. |
-| `cell_cp_J/kgK` | float | J kg⁻¹ K⁻¹ | Cell specific heat. |
-| `cell_k_W/mK` | float | W m⁻¹ K⁻¹ | Cell thermal conductivity. |
-| `V` | float | V | Cell nominal or open-circuit voltage. |
+| `load_profile` | category | - | constant-rate discharge, constant heat flux (capric acid case of Kumar2025) or charge-discharge cycling (Taghilou2022). |
+| `temperature_quantity` | category | - | Which cell temperature the source plots: maximum cell temperature, maximum surface temperature, cell centre temperature or lumped cell temperature. |
+| `C_rate` | number | 1/h | Discharge rate as a multiple of the nominal capacity. |
+| `h_W_m2K` | number | W m-2 K-1 | Convection coefficient at the outer surface. 0 means an adiabatic outer boundary, not a missing value. |
+| `T_ambient_K` | number | K | Ambient temperature. |
+| `T_initial_K` | number | K | Initial temperature of the cell and the PCM. Equal to T_ambient_K except for Taghilou2022, where it is 298.15 K in every case. |
 
-## 4. PCM descriptors
+## Uncertainty
 
-The two datasets name the base PCM properties differently. The quantities are the same. Rename
-before concatenating the sets.
-
-| Nanoparticle set | Fin set | Type | Unit | Description |
-|---|---|---|---|---|
-| `PCM type` | `PCM type` | category | - | PCM label, controlled vocabulary. Lowercase for the *n*-alkanes, for example `n-octadecane`. |
-| `cp_J/kgK` | `PCM_cp_J/kgK` | float | J kg⁻¹ K⁻¹ | Base PCM specific heat as reported by the source. |
-| `k_W/mK` | `PCM_k_W/mK` | float | W m⁻¹ K⁻¹ | Base PCM thermal conductivity as reported by the source. |
-| `latent_heat_J_kg` | `PCM_latent_heat_J_kg` | float | J kg⁻¹ | Latent heat of fusion. |
-| `ρ_PCM_kg/m3` | `ρ_PCM_kg/m3` | float | kg m⁻³ | Base PCM density. Note the Greek rho in the column name. |
-| `PCM thickness (mm)` | `PCM thickness (mm)` | float | mm | PCM layer thickness. Length scale for the dimensionless groups. |
-| `T_melting` | (not present) | float | K | PCM melting temperature. |
-
-## 5. Enhancement descriptors
-
-### Nanoparticle set
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `Graphene_loading_vol%` | float | vol% | Graphene loading. |
-| `CuO_loading_vol%` | float | vol% | Copper oxide loading. |
-| `Al_loading_vol%` | float | vol% | Aluminum loading. |
-| `Cu_loading_vol%` | float | vol% | Copper loading. |
-| `total_np_loading_vol%` | float | vol% | Sum of the four loadings. 0 marks a pure-PCM baseline. |
+| `u_T_K` | number | K | Standard uncertainty (k = 1) of the digitized temperature. 0 for simulations. Covers the reading of the figure only, not the error of the source model. |
+| `u_LF` | number | 1 | Standard uncertainty (k = 1) of the digitized liquid fraction. 0 for simulations. |
 
-### Fin set
+## Cell
 
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `Fin present (Y/N)` | category | - | `Y` or `N`. |
-| `Fin count per side` | float | - | Number of fins on each side of the cell. |
-| `Fin thicknes_mm` | float | mm | Fin thickness. Column name carries the original spelling. |
-| `fin_spacing_mm` | float | mm | Centre-to-centre fin spacing. |
-| `Fin material` | category | - | Fin metal, title case, for example `Copper`. |
-| `Inclination ° ` | float | deg | Fin inclination. Column name carries a degree sign and a trailing space. |
-| `fin_k_W_mK` | float | W m⁻¹ K⁻¹ | Thermal conductivity of the fin metal. |
-| `fin_metal_width_fraction` | float | - | Fraction of the cell width filled with fin metal. |
-| `fin_conductance_ratio` | float | - | Ratio of fin to PCM thermal conductivity. |
+| `capacity_Ah` | number | Ah | Nominal cell capacity. |
+| `voltage_V` | number | V | Nominal cell voltage. |
+| `cell_length_mm` | number | mm | In-plane length of the cooled face of the cell. |
+| `cell_width_mm` | number | mm | In-plane width of the cooled face of the cell. |
+| `cell_cp_J_kgK` | number | J kg-1 K-1 | Specific heat of the cell. |
+| `cell_k_W_mK` | number | W m-1 K-1 | Thermal conductivity of the cell as listed by the source; the in-plane value where the source gives direction-dependent values. |
 
-## 6. Harmonized effective properties
+## PCM
 
-Computed from the base properties and the loadings, the same way for every case, not taken from the
-source studies. Conductivity uses a Maxwell relation with a shape factor of 3 for spherical
-particles. For copper-aluminum mixes the conductivity is built in two steps, base with copper first,
-then the result with aluminum. Density and volumetric heat capacity are volume-weighted averages.
-The fin set has no nanoparticles, so its effective properties equal the base properties.
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `k_eff_W_mK` | float | W m⁻¹ K⁻¹ | Effective thermal conductivity. |
-| `rho_eff_kg_m3` | float | kg m⁻³ | Effective density. |
-| `cp_eff_J_kgK` | float | J kg⁻¹ K⁻¹ | Effective specific heat. |
-| `rhocp_eff_J_m3K` | float | J m⁻³ K⁻¹ | Effective volumetric heat capacity. |
-| `alpha_eff_m2_s` | float | m² s⁻¹ | Effective thermal diffusivity. |
+| `pcm_type` | category | - | PCM name in the controlled vocabulary: RT-25, RT-42, n-octadecane, n-eicosane, n-docosane, n-tetracosane, n-pentacosane, capric acid. |
+| `pcm_thickness_mm` | number | mm | Thickness of the PCM layer. Length scale of the Biot and Fourier numbers. |
+| `pcm_rho_kg_m3` | number | kg m-3 | Density of the base PCM, solid phase, as tabulated by the source. |
+| `pcm_cp_J_kgK` | number | J kg-1 K-1 | Specific heat of the base PCM, solid phase, as tabulated by the source. |
+| `pcm_k_W_mK` | number | W m-1 K-1 | Thermal conductivity of the base PCM, solid phase, as tabulated by the source. |
+| `pcm_k_liquid_W_mK` | number | W m-1 K-1 | Thermal conductivity of the base PCM, liquid phase, where the source gives one. |
+| `pcm_latent_heat_J_kg` | number | J kg-1 | Latent heat of fusion of the base PCM. Not reduced for the nanoparticle content. |
+| `T_solidus_K` | number | K | Solidus temperature, or the melting point where the source gives a single value. |
+| `T_liquidus_K` | number | K | Liquidus temperature. Empty where the source gives a single melting point. |
 
-Reference properties used in these relations:
+## Enhancement
 
-| Material | Role | ρ (kg m⁻³) | c_p (J kg⁻¹ K⁻¹) | k (W m⁻¹ K⁻¹) | L (kJ kg⁻¹) |
-|---|---|---:|---:|---:|---:|
-| RT-25 (paraffin) | PCM base | 780 | 2100 | 0.195 | 232.0 |
-| Copper (Cu) | nanoparticle / fin | 8900 | 385 | 387.6 | - |
-| Aluminum (Al) | nanoparticle / fin | 2700 | 903 | 237.0 | - |
-| Graphene | nanoparticle | 2250 | 643 | 5000.0 | - |
-| Copper oxide (CuO) | nanoparticle | 6500 | 540 | 18.0 | - |
-
-Properties of the other PCM bases (RT-42, n-octadecane, n-eicosane, capric acid, n-docosane,
-n-pentacosane, n-tetracosane) are stored per case as reported by each source rather than as a single
-reference value.
-
-## 7. Dimensionless groups
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `Lc_m` | float | m | Length scale. The PCM thickness. |
-| `Biot` | float | - | Surface convection against conduction through the PCM layer, from `h (W/m2k)`, `Lc_m`, and `k_eff_W_mK`. Fixed per case. |
-| `Fourier` | float | - | Elapsed time in diffusive units, from `alpha_eff_m2_s`, `Time_s`, and `Lc_m`. Grows along each transient, so it appears in the time-series files only. |
+| `graphene_vol_pct` | number | vol% | Graphene loading (nanoparticle dataset). |
+| `CuO_vol_pct` | number | vol% | Copper oxide loading (nanoparticle dataset). |
+| `Al_vol_pct` | number | vol% | Aluminum loading (nanoparticle dataset). |
+| `Cu_vol_pct` | number | vol% | Copper loading (nanoparticle dataset). |
+| `np_total_vol_pct` | number | vol% | Sum of the four loadings (nanoparticle dataset). |
+| `fin_count_per_side` | number | - | Number of metal fins on one side of the cell (fin dataset). |
+| `fin_thickness_mm` | number | mm | Fin thickness (fin dataset). |
+| `fin_spacing_mm` | number | mm | Clear distance between neighboring fins, where reported (fin dataset). |
+| `fin_inclination_deg` | number | degree | Fin angle from the horizontal: 0 horizontal, 90 vertical, 15 V-shaped, -15 A-shaped (fin dataset). |
+| `fin_material` | category | - | Copper or Aluminum (fin dataset). |
+| `fin_k_W_mK` | number | W m-1 K-1 | Thermal conductivity of the fin metal (fin dataset). |
+| `fin_metal_width_fraction` | number | 1 | Fin count times fin thickness divided by the cell width (fin dataset). |
+| `fin_conductance_ratio` | number | 1 | Fin-metal conductivity divided by the solid-phase PCM conductivity (fin dataset). |
+| `strip_count_per_side` | number | - | Number of PCM strips on one side of the cell (fin dataset, Kumar2025 Models 2 to 5). |
+| `strip_width_mm` | number | mm | Width of a PCM strip. |
+| `strip_gap_mm` | number | mm | Gap between PCM strips. |
+| `strip_orientation_deg` | number | degree | Orientation of the PCM strips: 0 horizontal, 90 vertical. |
+| `format_scale` | category | - | small (0.3 Ah) or large (300 Ah) for the two cell formats of Ismail2025; empty otherwise (fin dataset). |
 
-A Stefan number is not included. Across the sources the PCM melting temperature lies within about
-13 K of the reference and ambient temperatures, and a check showed that using the ambient
-temperature as the reference is adequate here. The fields needed to form one are in the records.
+## Derived
 
-## 8. Provenance and flags
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `source_paper` | category | - | Source study, or `USER (own CFD)` for the authors' simulations. Use this as the grouping variable for study-level splits. |
-| `source_figure` | category | - | The exact figure or table the case was read from. Figure level for the nanoparticle set, study level for the fin set. |
-| `data_type` | category | - | Whether the case holds a full transient or an endpoint value. |
-| `origin` | category | - | `literature` or `own_simulation`. |
-| `is_cross_reference_baseline` | boolean | - | Marks pure-PCM rows carried from the nanoparticle studies into the fin set. `True` for 55 of the 151 fin cases, `False` throughout the nanoparticle set. |
-| `qc_capacity_suspect` | boolean | - | Reserved for cases whose stated capacity is too small for their size. `False` for every case in v3.0.0. Capacity values are never overwritten on this basis. |
+| `k_eff_W_mK` | number | W m-1 K-1 | Effective thermal conductivity from the Maxwell relation, shape factor 3. Equals pcm_k_W_mK without particles. |
+| `rho_eff_kg_m3` | number | kg m-3 | Volume-weighted effective density. |
+| `cp_eff_J_kgK` | number | J kg-1 K-1 | Effective specific heat, rhocp_eff divided by rho_eff. |
+| `rhocp_eff_J_m3K` | number | J m-3 K-1 | Volume-weighted effective volumetric heat capacity. |
+| `alpha_eff_m2_s` | number | m2 s-1 | Effective thermal diffusivity, k_eff divided by rhocp_eff. |
+| `Lc_m` | number | m | Length scale of the dimensionless groups, the PCM thickness. |
+| `Biot` | number | 1 | h Lc / k_eff. |
 
-## 9. Per-case summary fields
+## Response
 
-In `*_case_features.csv` only, in addition to every field above except `Time_s` and `Fourier`.
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `n_T_points` | integer | - | Number of temperature samples in the case. |
-| `n_LF_points` | integer | - | Number of liquid-fraction samples in the case. |
-| `has_T` | boolean | - | Whether the case reports any temperature. |
-| `has_LF` | boolean | - | Whether the case reports any liquid fraction. |
-| `t_max_s` | float | s | Last reported time. |
-| `T_peak_K` | float | K | Maximum cell temperature over the case. |
-| `dT_max_K` | float | K | Peak temperature rise above ambient. The usual target variable. |
-| `T_60s_K`, `T_120s_K`, `T_300s_K`, `T_600s_K` | float | K | Cell temperature at four common elapsed times. Empty where the time lies outside the coverage of the case. |
-| `LF_60s`, `LF_120s`, `LF_300s`, `LF_600s` | float | - | Liquid fraction at the same times. |
-| `LF_terminal` | float | - | Last reported liquid fraction. |
-| `t_onset_melt_s` | float | s | Time at which the liquid fraction first passes 0.01. |
-| `t_melt50_s` | float | s | Time at which the liquid fraction reaches 0.5. |
+| `time_s` | number | s | Elapsed time from the start of the load (time-series and standardized files). |
+| `T_K` | number | K | Cell temperature, as defined by temperature_quantity (time-series and standardized files). Empty where not reported. |
+| `liquid_fraction` | number | 1 | Fraction of the PCM that has melted, 0 to 1 (time-series and standardized files). Empty where not reported. |
+| `Fourier` | number | 1 | alpha_eff t / Lc^2 (time-series files). |
 
-## 10. Long-format files
+## Case summary
 
-`*_standardized.csv` holds four rows per case, one for each of the common elapsed times.
-
-| Field | Type | Unit | Description |
+| Field | Type | Unit | Definition |
 |---|---|---|---|
-| `case_id` | integer | - | Case identifier. |
-| `source_paper` | category | - | Source study. |
-| `origin` | category | - | `literature` or `own_simulation`. |
-| `time_s` | integer | s | One of 60, 120, 300, 600. |
-| `T_K` | float | K | Cell temperature at that time. Empty where outside coverage. |
-| `liquid_fraction` | float | - | Liquid fraction at that time. Empty where outside coverage. |
+| `n_T_points` | integer | - | Number of temperature samples (case-feature files). |
+| `n_LF_points` | integer | - | Number of liquid-fraction samples (case-feature files). |
+| `has_T` | boolean | - | True if the record holds any temperature value (case-feature files). |
+| `has_LF` | boolean | - | True if the record holds any liquid-fraction value (case-feature files). |
+| `t_max_s` | number | s | Last reported time. For endpoint records, the nominal end of discharge, 3600 s divided by the C-rate, or the end time given by the source (case-feature files). |
+| `T_peak_K` | number | K | Highest temperature of the record (case-feature files). |
+| `dT_max_K` | number | K | T_peak_K minus T_initial_K. The original release used the ambient temperature as reference (case-feature files). |
+| `T_60s_K` | number | K | Temperature at 60 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `LF_60s` | number | 1 | Liquid fraction at 60 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `T_120s_K` | number | K | Temperature at 120 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `LF_120s` | number | 1 | Liquid fraction at 120 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `T_300s_K` | number | K | Temperature at 300 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `LF_300s` | number | 1 | Liquid fraction at 300 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `T_600s_K` | number | K | Temperature at 600 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `LF_600s` | number | 1 | Liquid fraction at 600 s, linear interpolation. Empty outside the reported time span (case-feature files). |
+| `LF_terminal` | number | 1 | Last reported liquid fraction (case-feature files). |
+| `t_onset_melt_s` | number | s | First sample time with liquid fraction above 0.01 (case-feature files). |
+| `t_melt50_s` | number | s | First sample time with liquid fraction of 0.5 or more (case-feature files). |
 
-## 11. Mapping files
+## Validation tables
 
-`*_case_mapping.csv` holds one row per case: `case_id`, the raw descriptors used to rebuild case
-identity, `n_steps` and `t_max` for the case, and the provenance fields `source_paper`,
-`source_figure`, and `data_type`. The fin mapping file adds a free-text `note` field recording any
-judgement made while attaching a source.
+| File | Content |
+|---|---|
+| `digitization_uncertainty.csv` | One row per source figure and variable: axis scale per pixel (raster) or per point (vector), line width, RMS trace residual, standard and expanded (k = 2) uncertainty. |
+| `repeat_digitization.csv` | Mean, RMS and maximum difference between two readings of the same published curve. |
+| `published_value_checks.csv` | Released values against numbers printed in, or plotted in another figure of, the same source. |
+| `corrections.csv` | Every record changed since the original release, with the change and the reason. |
+| `within_study_series.csv`, `within_study_summary.csv` | One-factor series inside single studies and their rank correlations. |
+| `between_study_variance.csv` | Share of the variance of ln(peak rise) that lies between studies. |
+| `cross_study_errors.csv`, `cross_study_predictions.csv`, `cross_study_fewshot.csv` | Leave-one-study-out and random-split tests. |
