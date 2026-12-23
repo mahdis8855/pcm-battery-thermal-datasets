@@ -6,17 +6,16 @@ message: >-
   If you use these datasets, please cite the Data Descriptor listed under
   preferred-citation.
 type: dataset
-version: 3.0.0
-date-released: "2026-07-17"
+version: revised-2026-12
+date-released: "2026-12-23"
 license: CC-BY-4.0
 repository-code: "https://github.com/mahdis8855/pcm-battery-thermal-datasets"
 abstract: >-
-  Two curated datasets of transient thermal response for passive lithium-ion
-  battery cooling with phase change materials. The nanoparticle set holds 91
-  cases and 34,644 time-series rows; the fin set holds 151 cases and 12,844
-  rows. Cases come from nine published studies and from simulations run by the
-  authors, harmonized onto one schema with effective properties, dimensionless
-  groups, and a complete source record.
+  Two curated datasets of the transient thermal response of lithium-ion cells
+  cooled by phase change material. 94 nanoparticle records and 136 fin records
+  describe 139 distinct cases from nine published studies and from simulations
+  by the authors, on one schema with source figure, digitization uncertainty,
+  effective properties and dimensionless groups.
 keywords:
   - lithium-ion battery
   - battery thermal management
@@ -33,7 +32,7 @@ authors:
     email: mnasiri@stevens.edu
   - family-names: Amini
     given-names: Erfan
-    affiliation: Center for Climate Systems Research, Columbia University
+    affiliation: Department of Earth and Environmental Sciences, Columbia University
   - family-names: Hadim
     given-names: Hamid
     affiliation: Department of Mechanical Engineering, Stevens Institute of Technology

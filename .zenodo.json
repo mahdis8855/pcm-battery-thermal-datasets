@@ -1,0 +1,34 @@
+{
+  "title": "Transient thermal-response data for nanoparticle-enhanced and fin-enhanced phase change material battery cooling",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "description": "<p>Two curated datasets of the transient thermal response of lithium-ion cells cooled by phase change material (PCM). The nanoparticle dataset holds 94 records and 35,981 time-series rows. The fin dataset holds 136 records and 13,269 rows. Together they describe 139 distinct cases from nine published studies and from simulations run by the authors: 56 with pure PCM, 45 with nanoparticles, 30 with metal fins, and 8 with PCM strips. All records share one schema with operating conditions, material properties, effective properties, dimensionless groups, source figure, and digitization uncertainty. Copies and repeated readings are linked to one primary record per case.</p><p>This revised release replaces the original release of July 2026. Every changed record is listed with the reason in validation/corrections.csv, and the changes are summarized in CHANGELOG.md. Documented by a Data Descriptor under review at Scientific Data.</p>",
+  "creators": [
+    {
+      "name": "Nasiri, Mahdieh",
+      "affiliation": "Department of Mechanical Engineering, Stevens Institute of Technology"
+    },
+    {
+      "name": "Amini, Erfan",
+      "affiliation": "Department of Earth and Environmental Sciences, Columbia University"
+    },
+    {
+      "name": "Hadim, Hamid",
+      "affiliation": "Department of Mechanical Engineering, Stevens Institute of Technology"
+    }
+  ],
+  "keywords": [
+    "lithium-ion battery",
+    "battery thermal management",
+    "phase change material",
+    "nanoparticle-enhanced PCM",
+    "fin-enhanced PCM",
+    "liquid fraction",
+    "digitization uncertainty",
+    "surrogate modelling",
+    "machine learning benchmark"
+  ],
+  "notes": "If you use these datasets, please cite the Data Descriptor and, when a result rests on one source, the original study given in the field source_doi. Data are released under CC BY 4.0 and code under the MIT License."
+}
